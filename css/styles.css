@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.onboarding-bg {
+    background: linear-gradient(180deg, #f5e9ff 0%, #e8f0ff 100%);
+    color: #1f2937;
+}
+
+.onboarding-bg h1 {
+    color: #1f2937;
+}
+
+.onboarding-bg p {
+    color: #4b5563;
+}
+
+.illustration-placeholder {
+    width: 180px;
+    height: 180px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #ffffff, #f1f5ff);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.onboarding-bg .btn-primary {
+    background-color: #6c4cff;
+    border: none;
+}
+
+.onboarding-bg .btn-primary:hover {
+    background-color: #5a3ee6;
+}
+
+
+.app-logo {
+
+    width: 100%;        
+    height: auto;        
+
+  
+    max-width: 280px;    
+
+    display: block;     
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 25px; 
+}
+
+
+@media (min-width: 992px) {
+    .app-logo {
+         max-width: 320px;
+    }
+}
+
+.hero-logo {
+    width: 100%;           
+    max-width: 300px;      
+    height: auto;          
+    margin-bottom: 20px;   
+    display: block;
+    margin-left: auto;    
+    margin-right: auto;
+}
+
+
+.header-logo {
+    height: 32px;         
+    width: auto;
+    display: block;
+}
+
+
+@media (max-width: 380px) {
+    .header-logo {
+        height: 28px; 
+    }
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 24px;
+}
+
+p {
+    margin-top: 8px;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    margin-top: 6px;
+}
+
+button {
+    border: none;
+    padding: 12px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.wallet-container {
+    width: 100%;
+    max-width: 380px;
+    background: transparent;
+}
+
+.wallet-title {
+    text-align: center;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.balance-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.balance-label {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 4px;
+}
+
+.balance-amount {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin: 0;
+}
+
+.balance-user {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin-top: 6px;
+}
+
+.wallet-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.wallet-action {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 14px;
+    border-radius: 14px;
+    background: #ffffff;
+    color: #1f2937;
+    text-decoration: none;
+    font-weight: 500;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.wallet-action.primary {
+    background: #6c4cff;
+    color: #ffffff;
+}
+
+.wallet-action:hover {
+    opacity: 0.95;
+}
+
+.logout-btn {
+    background: none;
+    border: none;
+    color: #6b7280;
+    font-size: 0.9rem;
+    cursor: pointer;
+    text-align: center;
+    width: 100%;
+}
+
+.transaction-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    padding: 14px 16px;
+    border-radius: 14px;
+    margin-bottom: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+
+.transaction-desc {
+    margin: 0;
+    font-weight: 500;
+    color: #1f2937;
+}
+
+.transaction-date {
+    color: #6b7280;
+}
+
+.transaction-amount {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.amount-positive {
+    color: #16a34a; 
+}
+
+.amount-negative {
+    color: #dc2626; 
+}
